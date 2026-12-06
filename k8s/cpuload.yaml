@@ -22,7 +22,7 @@ spec:
           type: RuntimeDefault
       containers:
       - name: cpuload
-        image: docker.io/muratcik/cpuload:1.0
+        image: docker.io/muratcik/cpuload:2.0
         ports:
         - containerPort: 8080
         securityContext:
